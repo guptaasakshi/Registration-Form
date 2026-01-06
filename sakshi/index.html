@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form id="registrationForm" action="#" method="POST">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        <small class="error-message" id="nameError">Name is required and should be alphabetic</small>
+      </div>
+
+      <div class="form-group">
+        <label for="program">Program</label>
+        <select name="program" id="program">
+          <option value="" disabled selected>Select your program</option>
+          <option value="cse">B.Tech(CSE)</option>
+          <option value="bca">B.Tech(BT)</option>
+          <option value="bca">B.Tech(BM)</option>
+          <option value="bca">B.Tech(AG)</option>
+          <option value="bca">BCA</option>
+          <option value="bca">BBA</option>
+          <option value="bca">BA</option>
+          <option value="bca">BSc</option>
+          <option value="bca">B.Com</option>
+          <option value="bca">BSc IT</option>
+          <option value="bca">MBA</option>
+          <option value="bca">MCA</option>
+          <option value="bca">M.Tech</option>
+          <option value="bca">LLB</option>
+          <option value="bca">BA LLB</option>
+        </select>
+        <small class="error-message" id="programError">Program is required</small>
+      </div>
+
+      <div class="form-group">
+        <label for="batchYear">Batch Year</label>
+        <input type="text" id="batchYear" name="batchYear" placeholder="Enter batch year (e.g., 2023)" required
+          pattern="\d{4}">
+        <small class="error-message" id="batchYearError">Batch year should be in YYYY format</small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email ID</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <small class="error-message" id="emailError">Please enter a valid email</small>
+      </div>
+
+      <div class="form-group">
+        <label for="mobNo">Mobile Number</label>
+        <input type="tel" id="mobNo" name="mobNo" placeholder="Enter mobile number" required pattern="^\d{10}$">
+        <small class="error-message" id="mobNoError">Please enter a valid 10-digit mobile number</small>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" placeholder="Enter your address" rows="4" required></textarea>
+        <small class="error-message" id="addressError">Address is required</small>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
